@@ -1,0 +1,6 @@
+/home/phucmai/.pyenv/versions/cw/lib/python3.9/site-packages/ipykernel_launcher.py -f /home/phucmai/.local/share/jupyter/runtime/kernel-66a0e230-7e16-4361-8e85-daa9b1fe1001.json
+Total CPA Time: 4.11
+Top five correlations: [0.05200789 0.05225253 0.05258682 0.05340975 0.05777655]
+Key guess: 0xcb 203
+Correlation: 0.05777655229122116
+Real key: 0x15 21
